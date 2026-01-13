@@ -65,6 +65,7 @@ export 'src/error.dart'
         ServiceApiNotEnabled,
         QuotaExceeded,
         UnsupportedUserLocation;
+export 'src/client.dart' show ApiClient;
 export 'src/firebase_ai.dart' show FirebaseAI;
 export 'src/image_config.dart' show ImageConfig, ImageAspectRatio, ImageSize;
 export 'src/imagen/imagen_api.dart'
