@@ -1,6 +1,6 @@
 name: firebase_ai
 description: Firebase AI Logic SDK.
-version: 3.11.0
+version: 3.11.0-cm.1
 homepage: https://firebase.google.com/docs/vertex-ai/get-started?platform=flutter
 topics:
   - firebase
